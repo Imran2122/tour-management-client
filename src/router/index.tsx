@@ -1,7 +1,10 @@
 import App from "@/App";
-import AdminLayout from "@/lasyout/AdminLayout";
+
 import About from "@/pages/About";
-import Analytic from "@/pages/Analytic";
+
+import Login from "@/pages/Login";
+import Register from "@/pages/Register";
+import Verified from "@/pages/Verified";
 import { createBrowserRouter } from "react-router";
 export const router = createBrowserRouter([
   {
@@ -16,14 +19,15 @@ export const router = createBrowserRouter([
   },
 
   {
-    Component: AdminLayout,
-    path: "admin",
-    children: [
-      {
-        path: "analytic",
-        Component: Analytic,
-      },
-    ],
+    Component: Login,
+    path: "/login",
   },
- 
+  {
+    Component: Register,
+    path: "/register",
+  },
+  {
+    Component: Verified,
+    path: "/verified",
+  },
 ]);
